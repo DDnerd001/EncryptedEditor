@@ -1,0 +1,10 @@
+format_version = 2
+
+[apps.EncryptedEditor]
+identifier = 'com.dd.EncryptedEditor'
+product = 'EncryptedEditor'
+version = '0.1.0'
+# The app's description. Displayed by some package managers.
+description = "An editor for encrypted files."
+
+icon = "icon.png" # Optional
